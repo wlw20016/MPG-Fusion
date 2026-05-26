@@ -1,0 +1,23 @@
+# Python cache and local runtime files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated data and model artifacts
+data/
+MIF_train/
+*.h5
+*.pth
+*.pt
+*.ckpt
+
+# Local/editor files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
